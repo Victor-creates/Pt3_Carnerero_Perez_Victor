@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pt3_Carnerero_Perez_Victor</string>
+    <string name="lifecycle_format">%1$s → s’ha executat %2$s</string>
+
+    <plurals name="times_executed">
+        <item quantity="one">%d cop</item>
+        <item quantity="other">%d cops</item>
+    </plurals>
+
+    <string name="onCreate_label">onCreate()</string>
+    <string name="onStart_label">onStart()</string>
+    <string name="onRestart_label">onRestart()</string>
+    <string name="onResume_label">onResume()</string>
+    <string name="onPause_label">onPause()</string>
+    <string name="onStop_label">onStop()</string>
+    <string name="onDestroy_label">onDestroy()</string>
+</resources>
